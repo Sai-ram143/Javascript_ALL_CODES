@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+&lt;html&gt;
+    <head>
+
+ <script>
+              
+   function fun1 ()
+   {
+
+             if(document.getElementById("un").value.length >=5
+             && document.getElementById("pw").value.length >=5  )
+             {
+                document.getElementById("butt1").disabled = false
+             }
+
+
+             else
+             {
+                document.getElementById("butt1").disabled = true
+
+             }
+
+
+   }
+
+
+
+ </script>
+    </head>
+
+    <body>
+
+
+        <form action = "location Object.html">
+
+               <label> Username </label>
+               <input type="text" id = "un" onblur = "fun1()" > <br> <br>
+               <label> Password <label>
+               <input type="password" id = "pw" onblur = "fun1()"> <br> <br>
+               <input type = "submit" id="butt1" disabled >
+
+        </form>
+
+
+
+
+    </body>
+
+
+</html>

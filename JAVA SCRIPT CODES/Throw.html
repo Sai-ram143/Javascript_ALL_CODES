@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+    var x = prompt("Enter any valid number")
+try{
+
+
+    if( x > 50 )
+       {
+       throw "Err1"
+       }
+      else if( x <= 50)
+       {
+        throw "Err2"
+
+       }
+
+        else(isNaN(x))
+        {
+       throw "Err3"
+        }
+}
+
+catch(err)
+{
+    if ( err == "Err1")
+    {
+        document.write("Value is too High")
+    }
+     
+    if ( err == "Err2")
+    {
+        document.write("Value is too low ")
+    } 
+
+    if( err == "Err3")
+    {
+        document.write("Error is not a number")
+    }
+  
+
+}
+        </script>
+    </head>
+
+    <body>
+
+    </body>
+</html>

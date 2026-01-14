@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <script>
+
+            function fun1()
+               {
+                 var r1 = document.getElementById("mal").checked
+                 var r2 = document.getElementById("fem").checked
+
+                 if( ( r1 == "") && (r2 == ""))
+                 {
+                    alert("select either Male or female")
+                    return false;
+                 }
+           
+                }
+
+        </script>
+    </head>
+
+
+    <body>
+
+        <form action ="Location.Replace.html">
+           <input type="radio" id = "mal"> MALE
+           <input type = "radio" id="fem"> FEMALE
+           <input type = "submit" onclick = "fun1()">
+    </form>
+
+    </body>
+
+</html>

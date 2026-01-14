@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+
+      function myfun()
+      {
+             var x = document.getElementById("valid").value
+
+             if ( x == "")
+             {
+                alert("Please fill the box")
+             }
+             else
+             {
+                alert ("You entered value is"+x)
+           
+             }
+      }
+
+
+
+        </script>
+    </head>
+
+
+    <body>
+        <form action = "EventType.html">
+`
+        <input type="text" id="valid">
+        <input type="submit" onclick = "myfun()" value = "Validate">
+
+    </form>
+
+    </body>
+</html>

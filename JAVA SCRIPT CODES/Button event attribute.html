@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+
+// Identifying which mouse button is clicked either "left" , "middle" or "right"
+
+function WhichButton(event)
+{
+    if('Which' in event)
+    {
+
+        switch(event)
+        {
+                case 1:
+                alert("Hello left Mouse button you clicked");
+                break;
+
+                case 2:
+                alert("Hello Middle Mouse button you clicked");
+                break;
+
+                case 3:
+                alert("Hello right Mouse button you clicked");
+                break;
+
+        }
+    }
+
+}
+        </script>
+    </head>
+
+
+    <body>
+        <div onmousedown="WhichButton(event)"> Hit the Button </div>
+
+    </body>
+</html>

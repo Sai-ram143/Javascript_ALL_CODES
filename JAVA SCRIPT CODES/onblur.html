@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+             function upper()
+             {
+                       var x= document.getElementById("fname")
+                       x.value = x.value.toUpperCase()
+             }
+
+             function lower()
+             {
+                       var x= document.getElementById("lname")
+                       x.value = x.value.toLowerCase()
+             }
+
+        </script>
+    </head>
+    <body>
+        <form action = "BSSRMOHAN.jpeg">
+            <label> Enter username in lowercase </label><br>
+            <input type="text" onblur="upper()" id="fname" > <br>
+            <label> Enter username in uppercase </label><br>
+            <input type="text" onblur="lower()" id="lname" >
+        </form>
+
+    </body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+
+            setInterval("Digital()",1000)
+                function Digital()
+                {
+                   var dt = new Date()
+                    str=dt.getHours()+":"+dt.getMinutes()+":"+dt.getSeconds()
+                    document.getElementById("demo").innerHTML= str
+                } 
+
+        </script>
+    </head>
+
+    <body>
+        <p id="demo" style="color:brown",font-size = 150px;font-family : candra></p>
+         
+    </body>
+</html>

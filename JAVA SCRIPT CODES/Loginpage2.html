@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <script>
+
+            function fun1(len,cid)
+            {
+                if(len == 0)
+                {
+                    document.getElementById(cid).style.borderColor = "red"
+                }
+                else
+                {
+                    document.getElementById(cid).style.borderColor = "green"
+                }
+
+
+            }
+
+
+
+        </script>
+
+   <style>
+
+    input 
+    {
+        border : 2px solid
+    
+    }
+    </style>
+
+    </head>
+
+    <body>
+
+        <form action = "history.html">
+
+            <label> Username </label>
+            <input type="text" id="un" onblur = "fun1(this.value.length,'un')" required> <br> <br>
+            <label> password </label>
+            <input type="password" id="pw"  onblur = "fun1(this.value.length,'pw')"  required> <br> <br>
+            <input type = "submit">
+
+        </form>
+
+    </body>
+</html>
